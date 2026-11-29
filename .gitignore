@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 本地台账与复盘产物（可能含比赛数据）
+*.log
+round_log.csv
+!assets/round_log_template.csv
+*_review_filled.md
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
